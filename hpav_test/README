@@ -14,6 +14,9 @@ Build Prerequisites
 Build on Linux
   make
 
+install on Linux
+sudo install
+
 Running on Linux
   sudo hpav_test
 
